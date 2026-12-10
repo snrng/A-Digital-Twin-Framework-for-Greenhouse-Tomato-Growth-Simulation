@@ -1,0 +1,93 @@
+# =====================================================================
+# Sera Büyüme + L-System Prototipi — Ayar Dosyası
+# Tüm model parametreleri burada; kodun içinde sabit sayı tutulmaz.
+# Varsayılan değerler orijinal repodaki (Greenhouse Digital Twin Prototype)
+# değerlerle birebir aynıdır; böylece "orijinal davranış" korunur.
+# =====================================================================
+
+[simulation]
+days = 60                 # simülasyon süresi (gün)
+interval_minutes = 60     # zaman adımı (dakika)
+seed = 42                 # rastgelelik tohumu (tüm senaryolarda aynı -> adil karşılaştırma)
+noise_level = 0.05        # sensör gürültüsü ölçeği
+start_date = "2026-05-01 00:00:00"
+
+[environment]             # baz sera iklimi (orijinal GreenhouseEnvironment varsayılanları)
+base_temp = 22.0          # günlük ortalama sıcaklık (°C)
+temp_amplitude = 6.0      # gün içi sıcaklık salınımı (± °C)
+base_humidity = 70.0      # ortalama bağıl nem (%)
+base_co2 = 800.0          # ortalama CO2 (ppm)
+max_par = 850.0           # öğle tepe PAR ışığı (µmol/m²/s)
+
+[growth]                  # basitleştirilmiş boy-büyüme modeli (orijinal PlantGrowthModel)
+initial_height = 5.0      # fide boyu (cm)
+max_height = 200.0        # lojistik tavan (cm)
+base_rate = 2.8           # en iyi koşulda potansiyel büyüme (cm/gün)
+base_temp = 10.0          # büyümenin başladığı alt sıcaklık (°C)
+temp_max = 38.0           # büyümenin durduğu üst sıcaklık (°C)
+temp_opt_min = 18.0       # optimum sıcaklık aralığı alt sınır
+temp_opt_max = 26.0       # optimum sıcaklık aralığı üst sınır
+humidity_opt_min = 60.0
+humidity_opt_max = 80.0
+humidity_factor_floor = 0.3
+light_half_saturation = 350.0   # Michaelis-Menten yarı doyum (µmol/m²/s)
+light_weight = 0.6        # çarpan = light_weight*f_light + (1-light_weight)
+                          # NOT: 0.6 iken gece de %40 büyüme olur -> ışık etkisi zayıf.
+                          # 1.0 yaparsanız büyüme tamamen ışığa bağlı olur.
+co2_ref = 400.0
+co2_gain = 0.35
+co2_span = 600.0
+co2_factor_min = 0.5
+co2_factor_max = 1.4
+co2_floor_ppm = 200.0
+co2_floor_factor = 0.2
+
+[structure]               # boy -> L-system yapısı bağlantısı
+axiom = "X"
+branch_angle = 25.0       # dallanma açısı (derece)
+max_stage = 4.0           # en yüksek gelişim evresi (= en fazla L-system iterasyonu)
+# Boy (cm) -> sürekli gelişim evresi eşlemesi (parçalı doğrusal).
+# Orijinal kod sert eşikler kullanıyordu: <20 cm:1, <60:2, <120:3, aksi:4
+height_anchors = [0.0, 20.0, 60.0, 120.0, 200.0]
+stage_anchors  = [0.0, 1.0, 2.0, 3.0, 4.0]
+vigor_window_days = 3     # yaprak rengi için son N günün ortalama çevresel çarpanı
+vigor_reference = 0.6     # referans senaryodaki tipik çarpan; bu değer ve üstü = tam yeşil
+vigor_floor = 0.3         # bu değer ve altı = tam sarı (yalnızca görsel gösterge)
+
+[structure.rules]
+X = "F[+X][-X]FX"
+F = "FF"
+
+# ---------------------------------------------------------------------
+# Senaryolar: [environment] değerlerinin üzerine yazılır.
+# Aynı başlangıç koşulu + aynı tohum -> farklar yalnızca iklimden gelir.
+# ---------------------------------------------------------------------
+[[scenarios]]
+key = "baseline"
+label = "Baseline (22 °C, 850 PAR)"
+
+[[scenarios]]
+key = "cool"
+label = "Cool (16 °C)"
+base_temp = 16.0
+
+[[scenarios]]
+key = "hot"
+label = "Hot (28 °C)"
+base_temp = 28.0
+
+[[scenarios]]
+key = "low_light"
+label = "Low light (425 PAR)"
+max_par = 425.0
+
+[[scenarios]]
+key = "high_light"
+label = "High light (1100 PAR)"
+max_par = 1100.0
+
+[[scenarios]]
+key = "hot_low_light"
+label = "Hot + low light"
+base_temp = 28.0
+max_par = 425.0
