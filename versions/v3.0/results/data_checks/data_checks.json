@@ -1,0 +1,220 @@
+{
+  "1_2_inside_light_vs_rmi": {
+    "2020 GROW1 Top": {
+      "max_value": 65146.0,
+      "rmi_next_day_rule": {
+        "days": 141,
+        "r": 0.562
+      },
+      "rmi_same_day_rule": {
+        "days": 142,
+        "r": 0.398
+      }
+    },
+    "2020 GROW2 Top": {
+      "max_value": 65474.0,
+      "rmi_next_day_rule": {
+        "days": 173,
+        "r": 0.419
+      },
+      "rmi_same_day_rule": {
+        "days": 174,
+        "r": 0.28
+      }
+    },
+    "2021 TotalIradiation_top": {
+      "max_value": 1336.7,
+      "median_at_13h": 27.5,
+      "rmi_next_day_rule": {
+        "days": 75,
+        "r": 0.704
+      },
+      "rmi_same_day_rule": {
+        "days": 75,
+        "r": 0.497
+      }
+    },
+    "2021 PAR_top": {
+      "max_value": 212.4,
+      "median_at_13h": 66.80000000000001,
+      "rmi_next_day_rule": {
+        "days": 75,
+        "r": 0.509
+      },
+      "rmi_same_day_rule": {
+        "days": 75,
+        "r": 0.438
+      }
+    },
+    "2021 PAR_bottom": {
+      "max_value": 721.4,
+      "median_at_13h": 27.5,
+      "rmi_next_day_rule": {
+        "days": 75,
+        "r": 0.704
+      },
+      "rmi_same_day_rule": {
+        "days": 75,
+        "r": 0.43
+      }
+    }
+  },
+  "3_night_light_p95_by_hour": {
+    "Hoogstraten winter 2018/19 — PAR bottom (µmol/m²/s)": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 1.0,
+      "6": 1.0,
+      "7": 1.0,
+      "8": 8.0,
+      "9": 37.0,
+      "10": 101.0,
+      "11": 142.0,
+      "12": 170.0,
+      "13": 182.2,
+      "14": 163.0,
+      "15": 86.0,
+      "16": 31.0,
+      "17": 10.0,
+      "18": 1.0,
+      "19": 1.0,
+      "20": 1.0,
+      "21": 1.0,
+      "22": 1.0,
+      "23": 1.0
+    },
+    "Leuven Jul–Sep 2021 — PAR_top (file units)": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 45.8,
+      "7": 51.3,
+      "8": 69.0,
+      "9": 89.7,
+      "10": 116.9,
+      "11": 122.7,
+      "12": 135.5,
+      "13": 150.1,
+      "14": 153.5,
+      "15": 144.7,
+      "16": 141.0,
+      "17": 115.5,
+      "18": 95.2,
+      "19": 67.8,
+      "20": 51.4,
+      "21": 47.7,
+      "22": 40.3,
+      "23": 0.0
+    },
+    "Leuven Feb–May 2022 — G (W/m²)": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 31.1,
+      "6": 49.4,
+      "7": 83.8,
+      "8": 113.5,
+      "9": 126.3,
+      "10": 133.2,
+      "11": 117.2,
+      "12": 119.1,
+      "13": 122.8,
+      "14": 119.1,
+      "15": 119.0,
+      "16": 135.1,
+      "17": 113.0,
+      "18": 64.1,
+      "19": 47.6,
+      "20": 47.6,
+      "21": 49.4,
+      "22": 40.3,
+      "23": 0.0
+    }
+  },
+  "4_nodes_2020": {
+    "records": 381,
+    "value_counts_of_nodes_minus_4x_truss": {
+      "10.0": 381
+    },
+    "records_with_missing_truss_but_node_value": [
+      {
+        "Date": "2020-08-21",
+        "Zone": "2",
+        "Plant ID": "10",
+        "Initialized number of nodes (estimate)": "10.0"
+      },
+      {
+        "Date": "2020-08-28",
+        "Zone": "2",
+        "Plant ID": "10",
+        "Initialized number of nodes (estimate)": "10.0"
+      },
+      {
+        "Date": "2020-09-04",
+        "Zone": "2",
+        "Plant ID": "10",
+        "Initialized number of nodes (estimate)": "10.0"
+      }
+    ]
+  },
+  "5_leaves_2021_mean_by_date": {
+    "2021-07-02": 8.8,
+    "2021-07-05": 10.72,
+    "2021-07-16": 13.12,
+    "2021-07-23": 14.11,
+    "2021-07-30": 18.58,
+    "2021-08-10": 15.2,
+    "2021-08-13": 15.5
+  },
+  "6_temperature": {
+    "2020": {
+      "start": "2020-01-07 00:00:00",
+      "end": "2020-11-02 10:45:00",
+      "hours_missing": 7,
+      "longest_gap_h": 4,
+      "duplicate_timestamps": 0
+    },
+    "2021": {
+      "start": "2021-06-07 00:00:00",
+      "end": "2021-09-30 22:59:00",
+      "hours_missing": 0,
+      "longest_gap_h": 0,
+      "duplicate_timestamps": 0
+    }
+  },
+  "7_yield_2018": {
+    "rows": 3461,
+    "rows_with_year_before_2000": 1,
+    "distinct_plant_id_values": 38,
+    "distinct_stems_row_column_plant_branch": 178,
+    "WRONG_grouping_by_plant_id_only_kg": {
+      "count": 24.0,
+      "mean": 74.9,
+      "std": 13.8,
+      "min": 41.7,
+      "25%": 65.7,
+      "50%": 73.4,
+      "75%": 82.6,
+      "max": 100.0
+    },
+    "correct_kg_per_stem_and_season": {
+      "count": 178.0,
+      "mean": 13.1,
+      "std": 7.6,
+      "min": 0.3,
+      "25%": 8.3,
+      "50%": 15.8,
+      "75%": 19.0,
+      "max": 24.4
+    },
+    "note": "Plant ID repeats in every row/column, so grouping by it alone sums many plants (≈ 75 kg). Grouping by row + column + plant + branch gives 13 kg per stem on average (up to 24 kg), which is plausible for a commercial high-wire crop."
+  }
+}

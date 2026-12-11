@@ -1,0 +1,13 @@
+# Greenhouse Prototype v3.0 — parameters calibrated on Hoogstraten 2020 (tools/calibrate.py)
+# Created 2026-10-21T17:09:53Z. Do not edit by hand; re-run the tool.
+# 2021 data were not used.
+
+[tomgro]
+Nm = 0.6681
+delta = 0.08853
+LAImax = 4.99204
+
+[structure]
+internode_max_cm = 7.35983
+internode_a50 = 74.79104
+first_truss_node = 13

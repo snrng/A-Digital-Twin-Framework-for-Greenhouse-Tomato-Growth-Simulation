@@ -1,0 +1,7 @@
+# Greenhouse Prototype v3.0 — parameters used (calibrated on Hoogstraten 2020)
+tomgro.Nm = 0.6681
+tomgro.delta = 0.08853
+tomgro.LAImax = 4.99204
+structure.internode_max_cm = 7.35983
+structure.internode_a50 = 74.79104
+structure.first_truss_node = 13

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Greenhouse Prototype v3.0"
+version: "v3.0"
+date-released: "2026-10-21"
+authors:
+  - family-names: "Ürünoğlu"
+    given-names: "Ayşe Sena"
+    affiliation: "Istanbul Technical University, Control and Automation Engineering"
+license: MIT
+references:
+  - type: software
+    title: "A Digital Twin Prototype for Greenhouse Crop Growth"
+    notes: "Original code base (MIT licence, see LICENSE_ORIGINAL_REPO)"
+  - type: article
+    authors:
+      - family-names: Jones
+        given-names: J. W.
+      - family-names: Kenig
+        given-names: A.
+      - family-names: Vallejos
+        given-names: C. E.
+    title: "Reduced state-variable tomato growth model"
+    journal: "Transactions of the ASAE"
+    volume: 42
+    issue: 1
+    start: 255
+    end: 265
+    year: 1999

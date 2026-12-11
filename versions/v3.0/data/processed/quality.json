@@ -1,0 +1,237 @@
+{
+  "sources": {
+    "xylem": "Šalagovič et al. (2024) Mendeley Data doi:10.17632/9hyv69sm82.1, CC BY 4.0",
+    "hoog": "Šalagovič et al. (2024) Mendeley Data doi:10.17632/tkbkzdt5nr.2 (licence not stated)"
+  },
+  "radiation_climatology_MJ_m2_d": {
+    "1": 2.12,
+    "2": 4.59,
+    "3": 11.48,
+    "4": 16.74,
+    "5": 22.81,
+    "6": 19.18,
+    "7": 16.9,
+    "8": 14.74,
+    "9": 12.5,
+    "12": 1.43
+  },
+  "xylem2020": {
+    "role": "calibration",
+    "climate": {
+      "temperature_source": "Priva central station above the canopy, 5 min → 1 h",
+      "temperature_record": "2020-01-07 00:00:00 → 2020-11-02 10:00:00",
+      "temperature_hours_missing": 7,
+      "temperature_longest_gap_h": 4,
+      "temperature_duplicates": 0,
+      "timezone_assumption": "local standard time (UTC+1); no DST jumps found",
+      "radiation_days_missing": 0,
+      "site": "Proefcentrum Hoogstraten (BE)",
+      "tau": 0.65,
+      "par_fraction": 0.43,
+      "umol_per_J": 4.57,
+      "lamps": "none",
+      "co2": "not measured (set-point 800 ppm used by the model)",
+      "start": "2020-01-30",
+      "end": "2020-09-05",
+      "light_source": "RMI daily global radiation (station 6464), distributed by solar elevation"
+    },
+    "observations": {
+      "plants": 12,
+      "zones": 2,
+      "node_count_definition": "cumulative nodes on the main stem incl. pruned ones (Šalagovič et al. 2025)",
+      "node_estimate_derived_from_trusses": true,
+      "node_estimate_formula": "nodes = 4 × highest truss + 10 in every record",
+      "node_records_removed": 3,
+      "node_mean_decreases_on": [
+        "2020-07-17"
+      ],
+      "lai_method": "LAI-2200C canopy analyser, 10 locations per plot",
+      "lai_dates": 7
+    }
+  },
+  "xylem2021": {
+    "role": "test",
+    "climate": {
+      "temperature_source": "Priva central station above the canopy, 5 min → 1 h",
+      "temperature_record": "2021-06-07 00:00:00 → 2021-09-30 22:00:00",
+      "temperature_hours_missing": 0,
+      "temperature_longest_gap_h": 0,
+      "temperature_duplicates": 0,
+      "timezone_assumption": "local standard time (UTC+1); no DST jumps found",
+      "radiation_days_missing": 0,
+      "lamp_hours_per_day": 9.17,
+      "site": "KU Leuven, Heverlee (BE)",
+      "tau": 0.65,
+      "par_fraction": 0.43,
+      "umol_per_J": 4.57,
+      "lamps": {
+        "on_hour": 6,
+        "off_hour": 22,
+        "threshold_W_m2": 250.0,
+        "lamp_par": 150.0
+      },
+      "co2": "not measured (set-point 800 ppm used by the model)",
+      "start": "2021-07-02",
+      "end": "2021-09-30",
+      "light_source": "RMI daily global radiation (station 6464), distributed by solar elevation"
+    },
+    "observations": {
+      "plants": 60,
+      "node_count_definition": "leaves + trusses on the plant; valid only until the first leaf pruning",
+      "nodes_valid_until": "2021-07-30",
+      "days_after_planting_note": "file column starts at 43 on 2021-07-02 although transplanting was 2021-06-24 (Šalagovič et al. 2025, Table 3); dates are used, not this column"
+    }
+  },
+  "xylem2022": {
+    "role": "held_out",
+    "climate": {
+      "temperature_source": "SHT41 sensor in the crop (no central-station file for 2022), 10 min → 1 h",
+      "temperature_record": "2021-12-15 00:00:00 → 2022-05-23 19:00:00",
+      "temperature_hours_missing": 1,
+      "temperature_longest_gap_h": 1,
+      "temperature_duplicates": 0,
+      "timezone_assumption": "local standard time (UTC+1); no DST jumps found",
+      "radiation_days_missing": 0,
+      "lamp_hours_per_day": 14.11,
+      "site": "KU Leuven, Heverlee (BE)",
+      "tau": 0.65,
+      "par_fraction": 0.43,
+      "umol_per_J": 4.57,
+      "lamps": {
+        "on_hour": 6,
+        "off_hour": 22,
+        "threshold_W_m2": 250.0,
+        "lamp_par": 150.0
+      },
+      "co2": "not measured (set-point 800 ppm used by the model)",
+      "start": "2022-01-07",
+      "end": "2022-03-09",
+      "light_source": "RMI daily global radiation (station 6464), distributed by solar elevation"
+    },
+    "observations": {
+      "plants": 16,
+      "day0_assumption": "Days after planting 0 = 2022-01-07 (start of measurements, Šalagovič et al. 2025 Table 3)",
+      "segment_2_starts_day": 47,
+      "variables": "increments since the first day of each marked segment: new nodes = new leaves + new flowering trusses; stem elongation",
+      "initial_nodes": 17.62,
+      "note": "no absolute stem length or dates in the file; 'New leaves' missing after the second segment's first day, so node increments exist for segment 1 only"
+    }
+  },
+  "hoog2018": {
+    "role": "held_out",
+    "climate": {
+      "temperature_source": "Priva central station above the canopy, 5 min → 1 h",
+      "temperature_record": "2018-04-26 12:00:00 → 2018-11-16 23:00:00",
+      "temperature_hours_missing": 3,
+      "temperature_longest_gap_h": 3,
+      "temperature_duplicates": 0,
+      "timezone_assumption": "local standard time (UTC+1); no DST jumps found",
+      "radiation_days_missing": 0,
+      "site": "Proefcentrum Hoogstraten (BE)",
+      "tau": 0.65,
+      "par_fraction": 0.43,
+      "umol_per_J": 4.57,
+      "lamps": "none",
+      "co2": "not measured (set-point 800 ppm used by the model)",
+      "start": "2018-04-27",
+      "end": "2018-09-15",
+      "light_source": "monthly radiation CLIMATOLOGY from RMI 2020–2022 (no outside radiation for this year) — structure-only season; biomass and yield outputs are not meaningful"
+    },
+    "observations": {
+      "growth": {
+        "rows_in": 4522,
+        "rows_with_invalid_date": 96,
+        "main_stems": 102,
+        "plant_key": "Row + Column + Plant ID (Plant ID alone is not unique)",
+        "stem_length": "cumulative sum of 'Stem growth' (first record = full length); stopped at the first gap",
+        "dates": 41
+      },
+      "yield": {
+        "harvest_rows": 3460,
+        "rows_with_invalid_date": 1,
+        "stems": 178,
+        "stem_key": "Row + Column + Plant ID + Branch",
+        "branches": {
+          "main": 2680,
+          "extra": 780
+        },
+        "season_total_kg_per_stem": {
+          "count": 178.0,
+          "mean": 13.08,
+          "std": 7.57,
+          "min": 0.35,
+          "25%": 8.27,
+          "50%": 15.76,
+          "75%": 18.97,
+          "max": 24.44
+        },
+        "season_total_kg_m2": 43.56,
+        "method": "cumulative truss fresh weight per stem, mean over all stems × 3.33 stems/m²"
+      },
+      "initial_nodes": "4 × highest truss + 10 (assumption, see 2020 file)"
+    }
+  },
+  "hoog2019": {
+    "role": "held_out",
+    "climate": {
+      "temperature_source": "Priva central station above the canopy, 5 min → 1 h",
+      "temperature_record": "2019-01-01 00:00:00 → 2019-10-01 23:00:00",
+      "temperature_hours_missing": 146,
+      "temperature_longest_gap_h": 144,
+      "temperature_duplicates": 0,
+      "timezone_assumption": "local standard time (UTC+1); no DST jumps found",
+      "long_gaps_filled_from_neighbouring_days": {
+        "hours": 132,
+        "gaps": [
+          [
+            "2019-03-14 18:00:00",
+            132
+          ]
+        ]
+      },
+      "radiation_days_missing": 0,
+      "site": "Proefcentrum Hoogstraten (BE)",
+      "tau": 0.65,
+      "par_fraction": 0.43,
+      "umol_per_J": 4.57,
+      "lamps": "none",
+      "co2": "not measured (set-point 800 ppm used by the model)",
+      "start": "2019-01-25",
+      "end": "2019-08-24",
+      "light_source": "monthly radiation CLIMATOLOGY from RMI 2020–2022 (no outside radiation for this year) — structure-only season; biomass and yield outputs are not meaningful"
+    },
+    "observations": {
+      "growth": {
+        "rows_in": 663,
+        "rows_with_invalid_date": 0,
+        "main_stems": 18,
+        "plant_key": "Row + Column + Plant ID (Plant ID alone is not unique)",
+        "stem_length": "cumulative sum of 'Stem growth' (first record = full length); stopped at the first gap",
+        "dates": 33
+      },
+      "yield": {
+        "harvest_rows": 482,
+        "rows_with_invalid_date": 0,
+        "stems": 23,
+        "stem_key": "X + Y + Plant + Branch",
+        "branches": {
+          "MS": 429,
+          "ES": 53
+        },
+        "season_total_kg_per_stem": {
+          "count": 23.0,
+          "mean": 15.98,
+          "std": 6.02,
+          "min": 0.64,
+          "25%": 14.96,
+          "50%": 17.03,
+          "75%": 19.0,
+          "max": 24.03
+        },
+        "season_total_kg_m2": 53.21,
+        "method": "cumulative truss fresh weight per stem, mean over all stems × 3.33 stems/m²"
+      },
+      "initial_nodes": "4 × highest truss + 10 (assumption, see 2020 file)"
+    }
+  }
+}

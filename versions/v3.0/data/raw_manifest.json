@@ -1,0 +1,610 @@
+{
+ "xylem": {
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2019/Central_2019.xlsx": {
+   "bytes": 1802443,
+   "sha256": "e2aa26579e070b7197f7cd15880d82546e8a257c9eee40d0479118a842dd41c1"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2019/Info.xlsx": {
+   "bytes": 8572,
+   "sha256": "0c0eb94b428afa3a2593156ea377995bb2fb513b7c1b09beb66ca7f4f14f9560"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2019/Light_2019.xlsx": {
+   "bytes": 1104384,
+   "sha256": "7892af2753611a62f5c87e75982a78f7d2b0aca5254351867aad473e7babf466"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/Central_2020.xlsx": {
+   "bytes": 2027530,
+   "sha256": "d6c820d2101f43ca732b1611871ef818cd2b6c3137b02b7efec80325561dfe63"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/GB10_2020.csv": {
+   "bytes": 681335,
+   "sha256": "2c044c3f19297e6336e7e5e9cfb907aff1e9727da18a644db67b84e7a3e675b3"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/GB3_2020.csv": {
+   "bytes": 1195959,
+   "sha256": "d55201d5ac6e4191affa9afa2e6ceddeef6520f7a1878b76d60e4637445b2e46"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/GB4_2020.csv": {
+   "bytes": 701354,
+   "sha256": "13d29b8b42ab28ecbb624b04601df4dc31b1e0836c4c9c866a7751ecd3b00ede"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/GB5_2020.csv": {
+   "bytes": 475968,
+   "sha256": "2f3be391955155f1a8077fa7556c88ebac25285fdddeaa20090ad1d6338fd6b7"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/GB6_2020.csv": {
+   "bytes": 1186168,
+   "sha256": "321c85c8d59391a8e171c2637ed2a112c03ab546a572ef3c2d3d8bdb874a2a79"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/GB7_2020.csv": {
+   "bytes": 1276815,
+   "sha256": "b5ad461105b99aa0a59eec74766e4cb7311706c2e3e9d1aa22b731fb7f1045ad"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/GB8_2020.csv": {
+   "bytes": 1176434,
+   "sha256": "9859f81c7e2417307c70c4221d17b0eb996c9d4c7af807e758ffaa5bdd3a0ac8"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/GB9_2020.csv": {
+   "bytes": 554291,
+   "sha256": "5db0d56cbdd91d194ea836683376ec80fca117ba436e58ef97961dd6e04ff737"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/Info.xlsx": {
+   "bytes": 9766,
+   "sha256": "f64f9d67f01199eea65f9f310c1d03d5431df2e5d87c99501165ad9a47440566"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/RMI_2020.xlsx": {
+   "bytes": 207304,
+   "sha256": "695e58ef08b127850fd84aa4f90b1a265fba7ee4e14567cfc8b98ca4fb355a44"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/S13_2020.csv": {
+   "bytes": 3770142,
+   "sha256": "a341917b8c3da24eb4e5930f9c05f01e8988f180f2fdd91bd364f12610030391"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/S15_2020.csv": {
+   "bytes": 4220556,
+   "sha256": "c37744f06b4694979331ed2602840dd4c7ce8a0e387b78871a641af5577d3e00"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/S3_2020.csv": {
+   "bytes": 6073904,
+   "sha256": "b0a00298c2ea803eda5c1380e1ab66b8236d5da3b67bc33ac0042f2666068f09"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/S4_2020.csv": {
+   "bytes": 5041056,
+   "sha256": "b2cb3d841241c30fb5c9db109d35c53698c6fe0931e08e6ba32a298a24416cf1"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/S6_2020.csv": {
+   "bytes": 5981916,
+   "sha256": "0000d57da7e917b2cb4253d17b5f46bad10aceb6f93f740267d45a6ff79cfc80"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2020/S7_2020.csv": {
+   "bytes": 3018858,
+   "sha256": "9e76e966548ff991f108d38a4ffe68e51a88c131a25fd97eb751c770f9233170"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2021/Central_2021.xlsx": {
+   "bytes": 89283,
+   "sha256": "1d9760a116dc1eb02e185e0750589efe4c0d7a0d284b79815e2e3bacaab6a210"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2021/Info.xlsx": {
+   "bytes": 8679,
+   "sha256": "6730397ea76cc0443c09c8d43978990943e187b3c22eed1603b5c29dcc5a6d8a"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2021/Light_2021.xlsx": {
+   "bytes": 213396,
+   "sha256": "3d692368e2475696321f624ef8bca6d7b3d8d8e7be537ac44d6c3a643bfddbe9"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2021/RMI_2021.xlsx": {
+   "bytes": 97500,
+   "sha256": "6fd44b381cc046f996cbf5e255d12ebaf1f70035a75cfdef4fdce1ff85a5ea42"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2022/Info.xlsx": {
+   "bytes": 10064,
+   "sha256": "cb888f8b4970df31796dec29cfb4be33173a68efb27cc46a30dd617eb7b3ad5a"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2022/Light_2022.xlsx": {
+   "bytes": 209275,
+   "sha256": "e2547b334859d7593b6e308bbdee3b37f807dd66102d50a7e10117b02f99b6ce"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2022/RMI_2022.xlsx": {
+   "bytes": 568296,
+   "sha256": "376616368be6c7a57044aae3f6478045f46bc7dc05f6217335ab101d3ce039d8"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2022/S_2022.xlsx": {
+   "bytes": 2334384,
+   "sha256": "65abb822e981d8e2568c8913b6ca2b8242a67ae64b6d0728eeb213e48000b726"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2023/Central_2023.xlsx": {
+   "bytes": 1238389,
+   "sha256": "d441ca326a4e0ac1e068624535c694cddc9fe72afc4e2fac01a9875d6a147b9b"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2023/Info.xlsx": {
+   "bytes": 8518,
+   "sha256": "a20e747f9fe3f662535cf87582c95a447d49d7583ad599bf4d520a2c29707def"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2024/Central_2024.xlsx": {
+   "bytes": 780839,
+   "sha256": "81b321e2baf842ae3f359edb4f84074ab20ce3aa70ff610a3308c3a9b4d4ed4b"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Environment/2024/Info.xlsx": {
+   "bytes": 8517,
+   "sha256": "7449e7a4af49b0d9128b3988d60fb64f552d09ff7ec1f73a44c919289eb999a6"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2020/2020a_fruit.csv": {
+   "bytes": 21148,
+   "sha256": "e90ed6bae44c042c465d8556ec1bb9a3538ba615659337a7bc609cecca7617c1"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2020/2020b_fruit.csv": {
+   "bytes": 21210,
+   "sha256": "e51f9688276fa516fec86ceebb4a6d0b49c6298c7bfdb2789194d2aee9591d53"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2020/Fruit_2020.xlsx": {
+   "bytes": 30039,
+   "sha256": "ecaa11bf575de436bffa23e2a3393e90f6c736ea2b562b691a0fe1a82062d129"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2020/Growth_2020.xlsx": {
+   "bytes": 29433,
+   "sha256": "4310c1356f1d84815aee03afa41a18f4a0812c02ef74e9bdf4a58c22bb16a83b"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2020/Info.xlsx": {
+   "bytes": 9386,
+   "sha256": "6ab5814e062477c73833ad4fc1e70d5d21d807f89619f0b7def333a5a2b62020"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2020/LAI_2020.xlsx": {
+   "bytes": 10676,
+   "sha256": "c51d26bfa574fe69172b71a058141371203004b20f361d8100a5e6713ae63577"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2020/LA_2019.xlsx": {
+   "bytes": 28683,
+   "sha256": "256cfa31a4c48768122670e3ccd04ac506be05c51e9c0f799bc3e37a359b1927"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2021/Info.xlsx": {
+   "bytes": 8764,
+   "sha256": "e762ef90576847fcacd7e6cd073187f7a3099177118fd88ced6769edc4179e1b"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2021/LA_2021.xlsx": {
+   "bytes": 12646,
+   "sha256": "2324018abb816f911314b0c198eced9755d4b8cad7a1423f61121a25a50b56ed"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2021/Leaves_2021.xlsx": {
+   "bytes": 16990,
+   "sha256": "a3740019cd8e409f75d2313f653c2f14ab4013742829e2a4432cd1624faccaae"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2021/PlantGrowth_2021.xlsx": {
+   "bytes": 24493,
+   "sha256": "ed55497eb34c8d1a99d9b2863dfa6a5c7b394907cd115acf2f72af8755da1757"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2021/Stem_2021.xlsx": {
+   "bytes": 11097,
+   "sha256": "9110b60c3dd6fb080f49ab5e03342fbafadedfc6fba1ea0340160e4aa2758491"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2022/Growth_2022.xlsx": {
+   "bytes": 11404,
+   "sha256": "addaf1387219d0050e4b8350a432441b6aecb997f987954a3b592943d14e6b05"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2022/Info.xlsx": {
+   "bytes": 8854,
+   "sha256": "b978859a82d1c4327142713fa2ab1afb2ac2a46cb6156477c6e472585507619e"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2022/LA_2022.xlsx": {
+   "bytes": 10860,
+   "sha256": "7367e4b3f6d5db7dd931d44c6b77fd1851ade667c705af6708c8911398985caa"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2022/Transpiration_2022.xlsx": {
+   "bytes": 11873328,
+   "sha256": "9c3d0b1e02c429da80fd3b5ff155443d7b00caad62bcbf8b5a53fb22734e8410"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2022/WP_2022.csv": {
+   "bytes": 1353,
+   "sha256": "db4cfee83b1f5ba9e4eb6cba6678aca843f4b992fc90f1e9eee3a5b32442406f"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2022/WP_2022.xlsx": {
+   "bytes": 10677,
+   "sha256": "960c53f9a42efbe74fbbb21b30f743a49a45b8b0e4826835c63bb31caa34ea84"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2023/Info.xlsx": {
+   "bytes": 8721,
+   "sha256": "dd23fa64a17fb110364007baefc418881082ea1ea9c42ba8a6c5555bfb51f7d5"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2023/Plant_2023.xlsx": {
+   "bytes": 8619,
+   "sha256": "efdd454f89bfe02cfcb8b83237cef59806d9d5f239ef0622c2f535bb49098d99"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2023/WP_2023.xlsx": {
+   "bytes": 9336,
+   "sha256": "f1c92efcb53102fa8eafb923145fd5444359b8210480e8a7fad60d0cc75f2838"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2024/Info.xlsx": {
+   "bytes": 8721,
+   "sha256": "dd23fa64a17fb110364007baefc418881082ea1ea9c42ba8a6c5555bfb51f7d5"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2024/Plant_2024.xlsx": {
+   "bytes": 8690,
+   "sha256": "5f702fc5e8a573ed607b4346ca0f2251fda9269111a19aeec880c9079868517c"
+  },
+  "Model prediction of xylem water potential in growing tomato plant under heterogeneous growing conditions dataset/Plant/2024/WP_2024.xlsx": {
+   "bytes": 9354,
+   "sha256": "d135d5e24c5ba313e495c003960e2bb316c28b0ba3421645f4606af4e309c2b3"
+  }
+ },
+ "hoog": {
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/PAR/2018/Info.xlsx": {
+   "bytes": 8457,
+   "sha256": "94271d0fe66682f9132b58e4b764b11c750bc9a4f75169760cb2e24eb3c1487f"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/PAR/2018/PAR1.xlsx": {
+   "bytes": 279707,
+   "sha256": "f9765e52f51c85ca49a15b438d129e9a5efcd77313d2d8cd17d90829891f8133"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/PAR/2018/PAR2.xlsx": {
+   "bytes": 356083,
+   "sha256": "303df4a7cb2fefd9fdbb2d5e50f6445a0645e6f6df7f979adab8055989ee7f3e"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/PAR/2019/Info.xlsx": {
+   "bytes": 8457,
+   "sha256": "94271d0fe66682f9132b58e4b764b11c750bc9a4f75169760cb2e24eb3c1487f"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/PAR/2019/PAR1.xlsx": {
+   "bytes": 2436578,
+   "sha256": "7a621b34e7fdde65c6e44a208ea9961fa63591ea4d04ffe94336df7a28fbdefa"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/PAR/2019/PAR2.xlsx": {
+   "bytes": 1177132,
+   "sha256": "cb115d28f5311b09154fdb53c7e25de1304bc1b02b724ecb4c0b190fcda1b031"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/PAR/2020/GROW1.xlsx": {
+   "bytes": 2772122,
+   "sha256": "67683e87b200cea80e68c60601190676f0ad03acf79d5b8a94d1dfbbf3574dda"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/PAR/2020/GROW2.xlsx": {
+   "bytes": 2931084,
+   "sha256": "c8c5a863bb42b2881113f688e8663f2a922659278547dbb3e778f01e98edc1ba"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/PAR/2020/Info.xlsx": {
+   "bytes": 8481,
+   "sha256": "a93c2e617da2664ccd575aa7a9d63609bef377f20022891797cb362678b21d9f"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/CENTRAL.xlsx": {
+   "bytes": 1333721,
+   "sha256": "12b19fd22df0f93ff868af83b257e12bdb2d0101a7a177e94ef79b481e3e926d"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/Info.xlsx": {
+   "bytes": 10275,
+   "sha256": "0584dc9e2112958bdbeb879e1acfcd2f9639955e89d403f2af1d6e231ad4c9cb"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S11.xlsx": {
+   "bytes": 294454,
+   "sha256": "7ecbac373ef5c75d8e00c69c39a6db86fbf30e8744cc1eae6566f8f913ab7302"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S12.xlsx": {
+   "bytes": 276618,
+   "sha256": "c5ca9bd1035821dfd1f013d1cd00f4e3baf8b98c2ed8e42a6f4b67931dc16561"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S13.xlsx": {
+   "bytes": 267639,
+   "sha256": "be85f8603ce83fbe3a193d014a366b80f6c5e615cf2bbeeb193b4c8d11cb3092"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S14.xlsx": {
+   "bytes": 281800,
+   "sha256": "4985284222f84f5dd1573b019a69ae3c1f929db04ae775fff04dcd73893ca9b3"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S34.xlsx": {
+   "bytes": 154336,
+   "sha256": "3ceac1f270d77f64262c4bb96cc479a36201411181d17f94f43c1a874e5f5c5e"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S35.xlsx": {
+   "bytes": 149359,
+   "sha256": "a721d83c2179235505c9fa2f95f98055b90eee56d96496cdab8aa0cd0e405395"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S36.xlsx": {
+   "bytes": 186596,
+   "sha256": "3d0af1939032cc5381f4fa7062b70ff18113f7b66c70b34fd6b1abb13b3ba4ab"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S37_73.xlsx": {
+   "bytes": 104918,
+   "sha256": "7e6bd7e0fcde0762aebee09009029b312d9a1b0f48c3155b10bbdb2411eeb123"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S38.xlsx": {
+   "bytes": 171721,
+   "sha256": "863393440f7c5a5bcb1c7cec0d0539bbc953adad074b1155ebf8af07ced29def"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S39.xlsx": {
+   "bytes": 160575,
+   "sha256": "547534b91acf9c9b5806c842a9689c0735865e1e9680f18efdbdb0e596a1d095"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S40_74.xlsx": {
+   "bytes": 108817,
+   "sha256": "24fdfa6a076b5d820b12bbfeab7b729186d569d2c3d3c5f2fa6a73daa1d502a2"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S42.xlsx": {
+   "bytes": 178492,
+   "sha256": "2b6ed00908c4148a00a65ac99cde6b423eee7458832b61e50bc18babfaf64d25"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S43.xlsx": {
+   "bytes": 175065,
+   "sha256": "4340c707f74212af5887216427800be9aaca336ea1ecd27553d75e53245c0775"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S44.xlsx": {
+   "bytes": 169740,
+   "sha256": "fe440f9a48f3bde6166ea5be860504cab00465cdaed717a2a4080eb43971c95b"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S45.xlsx": {
+   "bytes": 179996,
+   "sha256": "d97fe62120770fc897dfde252c17406c8f00b918baa9c8b7904d28e89cf39367"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S46.xlsx": {
+   "bytes": 78945,
+   "sha256": "60b567f89fc841865b709fd594cd41f22af1a0905294fa02451c9ec3b0ad52b7"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S47.xlsx": {
+   "bytes": 172039,
+   "sha256": "d5a061de2f00104f9ef025384aa3e95f404f37e4239444542fc97b52378ccd12"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S48.xlsx": {
+   "bytes": 171721,
+   "sha256": "a2ec64806ba73e92768783c335c467680bd19588913c155a53fb8a082b0cb05e"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S49.xlsx": {
+   "bytes": 187882,
+   "sha256": "ecce2217dcd30c3c829ef706008204a315a4e5b4527e0518f5621a47a77b365b"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S50.xlsx": {
+   "bytes": 196886,
+   "sha256": "74df0ee77d61669d49b001fa7d551de3926161c96d9ed0c4bd9ca959cd3a9bb1"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S51_76.xlsx": {
+   "bytes": 122974,
+   "sha256": "90f4b6ff67a8c87d3ff47074386ea0d7d33e9422a3442152e039b5bc6c61a100"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S52.xlsx": {
+   "bytes": 190315,
+   "sha256": "ba975f5ac6b13d479deb05faeecfa7a29e762a5a075dad48521abbc4d83077f3"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S53.xlsx": {
+   "bytes": 183145,
+   "sha256": "ca88a00d2e34d247e5aede5761d7ad17aa24e0fa17457e6120f12787b4151c55"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S54.xlsx": {
+   "bytes": 186411,
+   "sha256": "906fa7f6e267e2e5df8069119bee1628e511145cea10d01729d2e78ef59e073b"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S55.xlsx": {
+   "bytes": 180828,
+   "sha256": "0b6126c915820c59805e265d87cc5f01ce98e7060d791e2a333a2dc31a0c3da0"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S56_22.xlsx": {
+   "bytes": 102165,
+   "sha256": "69a9d54134b4478687ef7531976fccdcf3e246031e2eff147c1a56fa49106016"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S57.xlsx": {
+   "bytes": 184921,
+   "sha256": "d002d94789ffe4fa33f38faea7b281e81517025e2ed26c77d82a0a84f612f9db"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S58.xlsx": {
+   "bytes": 139377,
+   "sha256": "0dc1e248ec3e282215bce578c4e88ee0247d32367ab6acf32fdb25c189b8bb35"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S59.xlsx": {
+   "bytes": 96041,
+   "sha256": "9c69f74fd8a2adcab1d27ad8f60389e2f65395aafbb2b0170b38d1d2b3635cc6"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S60.xlsx": {
+   "bytes": 112219,
+   "sha256": "ddab61569cfe441763c2fd5d07cb85b4d807a4fdb83aef9845d51dcf642bcf8d"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S61.xlsx": {
+   "bytes": 118507,
+   "sha256": "b40ed0f22f0d79b9e5b5f07095223902db3174aa4da375f1aebfe617a90536ad"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S62.xlsx": {
+   "bytes": 165087,
+   "sha256": "7f83aad911ee33888cf7101fd871509953cac3001ce922ed90a33c765661675e"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S63.xlsx": {
+   "bytes": 171604,
+   "sha256": "10a0e09be49df04e10206e1bd57cb733e0e3cc24db6afbdb65007234de1ae3dc"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S64.xlsx": {
+   "bytes": 150215,
+   "sha256": "f873001b4439a51e821c748d15edb467391dcde17a1d4d4554539bb24913fa83"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S65_23.xlsx": {
+   "bytes": 91429,
+   "sha256": "5b89a1b2c8432db3bb80d27773ffd51962e81c28cab1c12d47f6caa57e0b18ab"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S66.xlsx": {
+   "bytes": 109027,
+   "sha256": "b432b062b1e64dfe052967ebd814a8af4464617449ee0e776abcf51602e78b5f"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S67.xlsx": {
+   "bytes": 156194,
+   "sha256": "ff4044f445f8cde4766735b0cfa9dfce850f4c1c72d54d5ff880363b4bd420f8"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S68_75.xlsx": {
+   "bytes": 100108,
+   "sha256": "f67b1749d19304b594ed4d17c39b4669105309a4d14f4bdde3c471f99caa6519"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S69.xlsx": {
+   "bytes": 148335,
+   "sha256": "22b13cd08a01e7156a4711c9555daed2b5a95afb2a4a2fa82e1a3c6e96f9cf8c"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S70.xlsx": {
+   "bytes": 139909,
+   "sha256": "01b6393c4ff9cffa9ebfeb4cceae58ae5563353415ce8c08ae5ad67eca4fd428"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S71.xlsx": {
+   "bytes": 158241,
+   "sha256": "5e5a8c99f6f6ea543af9b1a12fc9192939a8059e3184b1c745111cad33e05202"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2018/S9.xlsx": {
+   "bytes": 239811,
+   "sha256": "7bf1f7d6b25c98f3f602bacc21ae7f525357174230371c58bbf6e1546a6faf15"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/CENTRAL.xlsx": {
+   "bytes": 1801559,
+   "sha256": "9e2b1d8ed2cd10da4ea81298f56ff30ddedc7398111522bdf14cc6457eb02816"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/G10.xlsx": {
+   "bytes": 952963,
+   "sha256": "501e906f64fdbe1b8854ec89a243f2d3e37f6058d82c4d1e5d2533052490487b"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/G3.xlsx": {
+   "bytes": 1221740,
+   "sha256": "e04b552c6ba8ff645f6801729a23fa33ada0f62fc65d16868fe9a29408985d09"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/G4.xlsx": {
+   "bytes": 1153713,
+   "sha256": "b6ac3c54b0778ca9a5c6acf3e2b52aec4568e2ad7e9cf0dd627f29ecd90d267a"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/G5.xlsx": {
+   "bytes": 1216424,
+   "sha256": "434ae3ad61fb50e7527685a7897195d948fa418010514b597997a11c39f6a9b3"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/G6.xlsx": {
+   "bytes": 1057824,
+   "sha256": "192e68df25e8c19e911117139eae2a9b2d94c439324b3f55f2ad57c518c93d06"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/G7.xlsx": {
+   "bytes": 1095708,
+   "sha256": "6b526f723817293cedbd1b0753b25e91bb546ef95bba07debedd59ddda675ff1"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/G8.xlsx": {
+   "bytes": 953839,
+   "sha256": "44d2263c1d4c9c28ddd3a491766317e402346ffd2b4611b6a81fab43ec3c4ee8"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/G9.xlsx": {
+   "bytes": 976313,
+   "sha256": "9ad0f16136e699ab28645ae497cb983322d4988d30ff5f5fe7c5638a0d1ceae5"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/Info.xlsx": {
+   "bytes": 11740,
+   "sha256": "c22e5d973cc9e0110b594ccc3c7797a2b12150648c7bba25a72b7df0cca1bf08"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/S1.xlsx": {
+   "bytes": 503084,
+   "sha256": "49ca0d1eb942de944cd018017823860bf4f517e53aeea150c9bdff4b9c7c24f7"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/S10.xlsx": {
+   "bytes": 516295,
+   "sha256": "e5d3cdc702f64342b2ed45e5066c35a30d96c6867a9e796f816ba4a284f5a98f"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/S2.xlsx": {
+   "bytes": 521856,
+   "sha256": "9fad47f6f3793880701e78cca1478ebbc6593d0cbd7162b8e97ceb1e37e3cd6b"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/S3.xlsx": {
+   "bytes": 518773,
+   "sha256": "228eb98baaa47fb38f1a6c601bd75f0ac4ce356768c5beb2dd56615ed255292f"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/S4.xlsx": {
+   "bytes": 468418,
+   "sha256": "c0f6768584704717db00b4f58135df3765395d9fc661e55f1bf1632c3f475b34"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/S5.xlsx": {
+   "bytes": 474755,
+   "sha256": "584d8dc3e9495987fe0fdd0e032059277564e4482b0d8c680c1acff06399c52b"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/S6.xlsx": {
+   "bytes": 528002,
+   "sha256": "ef14845fc31cc79f138cd62dd9caa8a2f3ce2e96e2dad9571396c5261097a4dc"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/S7.xlsx": {
+   "bytes": 525791,
+   "sha256": "954bacedc6e4bc24b76128447f3bbda585c9f301566002b8a34342a44e244a1d"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/S8.xlsx": {
+   "bytes": 468912,
+   "sha256": "6b9c5963496da1e2884cfdff8451eabab35dee66e1b031cb606e6b5f7b9d957c"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2019/S9.xlsx": {
+   "bytes": 513757,
+   "sha256": "893fc6da779ada6a76c901c4d5881ca9bbf2bef06ac34c21ba120738432deea8"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/CENTRAL.xlsx": {
+   "bytes": 2027834,
+   "sha256": "2921b8b234b5c5380089fed0bb11eee2dc8afb942a8c371a3c4880f7bb141383"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/G10.csv": {
+   "bytes": 1430000,
+   "sha256": "bc698ece6b2fab024050114a77779776fddf3cc2cd98ba2199ed34c2cf61208e"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/G3.csv": {
+   "bytes": 2457350,
+   "sha256": "b7f4e263f0b2a1d1252c089ea137e3b57d21d0836b3166bc3ac4d3cd33623d2e"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/G4.csv": {
+   "bytes": 1440317,
+   "sha256": "858cb0f3c57883c4dbd762a3c419ee791998b353a93f09988390312bff7700c8"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/G5.csv": {
+   "bytes": 977715,
+   "sha256": "9c8dca901b0d2a1213a183f1dbeb699272c197058d712a67b2ce2ebe3eeff41d"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/G6.csv": {
+   "bytes": 2436077,
+   "sha256": "24ecc463c37943cac31ac2ba6d2e91b1975755287884e3b2c253d3832884f7ff"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/G7.csv": {
+   "bytes": 2621808,
+   "sha256": "4e8ecb66a7c39d340873713fd20f3661a40f738e90cdc8b6109bfc4ce39db36b"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/G8.csv": {
+   "bytes": 2416293,
+   "sha256": "4fbfa52bbf93a647cecb6bf49e13173bf6b1a74c41b1d9fabfc642513ea89cac"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/G9.csv": {
+   "bytes": 1138504,
+   "sha256": "83c89e65b2e3b1980d61bca6d91701a98d3c3fad84c6c68580bc98d947efbe5f"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/Info.xlsx": {
+   "bytes": 10852,
+   "sha256": "b8636dc6ac5ca58e1c707e2166f0de0b7ce373479add4c61f61e40f6f3a448fd"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/STRIP_13.csv": {
+   "bytes": 5855604,
+   "sha256": "4ec2cfca87506e17293628eb3b0b443b19acf4d0d9eb472801eb027b3b140671"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/STRIP_15.csv": {
+   "bytes": 5659233,
+   "sha256": "b7c5521846a90d2a76dc18494b71aa38ecd2bc298c82aaaf48202c896b45561b"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/STRIP_3.csv": {
+   "bytes": 8201804,
+   "sha256": "45b0e1b32bd9e3d2b30135bb3156eb546a7254acbf4388d241836cca3f16c4f9"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/STRIP_4.csv": {
+   "bytes": 7981851,
+   "sha256": "ba97aca3ebd9eda757e266158c7657291ced277a7372510bfb49bacf34694a65"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/STRIP_6.csv": {
+   "bytes": 9650593,
+   "sha256": "5eda0d5927a3035aba38c30b0c3e805afcd1ae2a24ebddc2379a196e9204bf46"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/Environment/T&RH/2020/STRIP_7.csv": {
+   "bytes": 4836448,
+   "sha256": "b7e8c8676f2a9798215dbdae5cd68d003a841bf53371bde6dc0d44d65f1110d7"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/PlantData/Growth_2018.xlsx": {
+   "bytes": 227543,
+   "sha256": "8dbbb9d814847fb2ee852a91f8b3d5533dccaf872cc24f54780c8a359de3679a"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/PlantData/Growth_2019.xlsx": {
+   "bytes": 51426,
+   "sha256": "743fd740376078a71027f9303804d2431a4d72000f0306bb99175baab705685a"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/PlantData/Info.xlsx": {
+   "bytes": 12762,
+   "sha256": "86775bd646329dbfe070432bfac46cd5c1a507697748ab5ebd4482164ac9fe85"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/PlantData/Quality_2020.xlsx": {
+   "bytes": 15544,
+   "sha256": "553335c94384facd743de1c79ec4e5bc3c8f567b8e78f44a551b5a68a8527e00"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/PlantData/Yield_2018.xlsx": {
+   "bytes": 179111,
+   "sha256": "0b61ef0d190a8320ab98fd0a65cdb6fbf50715106538704128d670d86ac72442"
+  },
+  "Microclimate monitoring in commercial tomato (Solanum Lycopersicum L.) greenhouse production and its effect on plant growth, yield and fruit quality dataset/PlantData/Yield_2019.xlsx": {
+   "bytes": 43853,
+   "sha256": "30971a0a7e8147fb493c4822afa46957fb4b9619a10632012115df4e10f77a77"
+  }
+ }
+}

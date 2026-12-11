@@ -1,0 +1,64 @@
+{
+  "app": "Greenhouse Prototype",
+  "version": "3.0.0",
+  "run_id": "e8101780b0",
+  "created_utc": "2026-10-21T17:31:57Z",
+  "python": "3.13.16",
+  "libraries": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "matplotlib": "3.11.2"
+  },
+  "climate_source": "synthetic",
+  "climate_file": null,
+  "day_period": {
+    "definition": "solar",
+    "par_threshold": 0.0,
+    "start_hour": 6,
+    "end_hour": 18
+  },
+  "supplemental_lighting": "not modelled (see README, 'Supplemental lighting')",
+  "scenarios": [
+    {
+      "key": "baseline",
+      "label": "Baseline (22 °C, 850 PAR, 800 ppm)"
+    },
+    {
+      "key": "cool",
+      "label": "Cool (16 °C)"
+    },
+    {
+      "key": "hot",
+      "label": "Hot (28 °C)"
+    },
+    {
+      "key": "low_light",
+      "label": "Low light (425 PAR)"
+    },
+    {
+      "key": "high_light",
+      "label": "High light (1100 PAR)"
+    },
+    {
+      "key": "hot_low_light",
+      "label": "Hot + low light"
+    },
+    {
+      "key": "co2_400",
+      "label": "CO₂ 400 ppm"
+    },
+    {
+      "key": "co2_1000",
+      "label": "CO₂ 1000 ppm"
+    }
+  ],
+  "units": {
+    "total_par": "µmol m-2 s-1",
+    "dli": "mol m-2 d-1",
+    "temperature": "°C",
+    "co2": "ppm",
+    "W, Wf, Wm": "g dry matter m-2",
+    "LAI": "m2 leaf m-2 ground",
+    "height": "cm"
+  }
+}
