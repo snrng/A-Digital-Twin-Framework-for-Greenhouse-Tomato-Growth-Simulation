@@ -1,0 +1,184 @@
+# Greenhouse Prototype v2.2 — settings used for run 95127d4577
+# Re-run: python run_experiments.py --config config_used.toml
+
+[simulation]
+days = 120
+interval_minutes = 60
+seed = 42
+noise_level = 0.05
+start_date = "2026-05-01 00:00:00"
+
+[climate]
+source = "synthetic"
+file = ""
+co2_default_ppm = 800.0
+max_gap_steps = 3
+
+[day_period]
+definition = "solar"
+par_threshold = 0.0
+start_hour = 6
+end_hour = 18
+
+[environment]
+base_temp = 22.0
+temp_amplitude = 6.0
+base_humidity = 70.0
+base_co2 = 800.0
+max_par = 850.0
+
+[tomgro]
+Nm = 0.5
+rho = 3.1
+delta = 0.038
+beta = 0.169
+Nb = 16.0
+LAImax = 4.0
+Vmax = 8.0
+p1 = 2.0
+NFF = 22.0
+KF = 5.0
+alphaF = 0.8
+nu = 0.135
+Tcrit = 24.4
+DFmax = 0.08
+tau = 0.0693
+D = 2.593
+K = 0.58
+m = 0.1
+Qe = 0.0645
+Q10 = 1.4
+rm = 0.016
+E = 0.7
+photosynthesis_integration = "hourly"
+node_rate_integration = "hourly"
+clip_negative_growth = false
+
+[tomgro.init]
+N = 6.0
+LAI = 0.006
+W = 0.28
+Wf = 0.0
+Wm = 0.0
+
+[tomgro.functions]
+fN_source = "reduced_spreadsheet"
+fN_a = 0.25
+fN_b = 0.025
+fN_c = 2.5
+fN_d = 0.05
+fN_table_T = [0.0, 9.0, 12.0, 28.0, 50.0]
+fN_table_v = [0.0, 0.0, 0.55, 1.0, 0.0]
+pgred_table_T = [0.0, 9.0, 12.0, 28.0, 35.0, 50.0]
+pgred_table_v = [0.0, 0.67, 1.0, 1.0, 0.0, 0.0]
+qe_source = "temperature"
+qe_a = 0.084
+qe_b = 0.143
+qe_c = 0.0295
+qe_t0 = 23.0
+lambda_const = 1.0
+fR_a = 0.18
+fR_b = 0.0032
+fR_min = 0.02
+fF_slope = 0.0625
+fF_tmin = 8.0
+DF_slope = 0.0714
+DF_t0 = 9.0
+g_slope = 0.154
+g_floor = 0.09
+
+[structure]
+T_base = 10.0
+first_truss_node = 8
+leaves_per_truss = 3
+init_tt_per_node = 24.0
+internode_max_cm = 8.0
+internode_a50 = 75.0
+internode_s = 15.0
+truss_a50 = 300.0
+truss_s = 60.0
+phyllotaxis_deg = 130.0
+leaf_angle_deg = 35.0
+leaf_shape_factor = 0.3
+min_projection = 0.3
+truss_display_ref_g = 20.0
+
+[output]
+fruit_dry_matter_fraction = 0.055
+
+[legacy]
+
+[legacy.growth]
+initial_height = 5.0
+max_height = 200.0
+base_rate = 2.8
+base_temp = 10.0
+temp_max = 38.0
+temp_opt_min = 18.0
+temp_opt_max = 26.0
+humidity_opt_min = 60.0
+humidity_opt_max = 80.0
+humidity_factor_floor = 0.3
+light_half_saturation = 350.0
+light_weight = 0.6
+co2_ref = 400.0
+co2_gain = 0.35
+co2_span = 600.0
+co2_factor_min = 0.5
+co2_factor_max = 1.4
+co2_floor_ppm = 200.0
+co2_floor_factor = 0.2
+
+[legacy.structure]
+axiom = "X"
+branch_angle = 25.0
+max_stage = 4.0
+height_anchors = [0.0, 20.0, 60.0, 120.0, 200.0]
+stage_anchors = [0.0, 1.0, 2.0, 3.0, 4.0]
+vigor_window_days = 3
+vigor_reference = 0.6
+vigor_floor = 0.3
+
+[legacy.structure.rules]
+X = "F[+X][-X]FX"
+F = "FF"
+
+[[scenarios]]
+key = "baseline"
+label = "Baseline (22 °C, 850 PAR, 800 ppm)"
+
+[[scenarios]]
+key = "cool"
+label = "Cool (16 °C)"
+base_temp = 16.0
+
+[[scenarios]]
+key = "hot"
+label = "Hot (28 °C)"
+base_temp = 28.0
+
+[[scenarios]]
+key = "low_light"
+label = "Low light (425 PAR)"
+max_par = 425.0
+
+[[scenarios]]
+key = "high_light"
+label = "High light (1100 PAR)"
+max_par = 1100.0
+
+[[scenarios]]
+key = "hot_low_light"
+label = "Hot + low light"
+base_temp = 28.0
+max_par = 425.0
+
+[[scenarios]]
+key = "co2_400"
+label = "CO₂ 400 ppm"
+base_co2 = 400.0
+
+[[scenarios]]
+key = "co2_1000"
+label = "CO₂ 1000 ppm"
+base_co2 = 1000.0
